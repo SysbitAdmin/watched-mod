@@ -1,0 +1,15 @@
+{
+  "name": "watched-mod",
+  "version": "1.0.0",
+  "appName": "Watched",
+  "description": "Watched preko TizenBrewa",
+  "packageType": "mods",
+  "websiteURL": "https://watched.cx/",
+  "main": "main.js",
+  "keys": [
+    "MediaPlayPause", "MediaPlay", "MediaPause",
+    "MediaStop", "MediaFastForward", "MediaRewind"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/tvojuser/watched-mod.git" },
+  "license": "MIT"
+}
